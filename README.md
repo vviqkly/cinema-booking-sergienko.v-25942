@@ -58,8 +58,6 @@ cmake -S . -B build -DCMAKE_PREFIX_PATH="C:/Qt/6.8.3/msvc2022_64"
 .\build\Debug\cinema_console.exe
 ```
 
-Пароль администратора: admin.
-
 Запуск производится из корневой директории проекта, в которой находится файл `cinema.db`.
 
 Пароль администратора: `admin`.
