@@ -44,11 +44,15 @@ cmake --build build --config Debug
 Если Qt не найден, необходимо указать путь к нему:
 ```bash
 cmake -S . -B build -DCMAKE_PREFIX_PATH="C:/Qt/6.8.3/msvc2022_64"
+cmake --build build --config Debug
 ```
 Путь к Qt зависит от места его установки.
 
 # Запуск
-
+Если библиотеки Qt не добавлены в переменную окружения PATH, необходимо выполнить:
+```bash
+$env:Path = "C:\Qt\6.8.3\msvc2022_64\bin;$env:Path"
+```
 Графический интерфейс:
 ```bash
 .\build\Debug\cinema.exe
